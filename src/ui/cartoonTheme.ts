@@ -1,0 +1,47 @@
+export const cartoonTheme = {
+  color: {
+    sky: "#7fd3ff",
+    skyDeep: "#43a7f5",
+    cream: "#fff7df",
+    card: "#ffffff",
+    ink: "#243b53",
+    muted: "#58738c",
+    blue: "#2777ff",
+    blueDark: "#1454c9",
+    yellow: "#ffd166",
+    yellowDark: "#f4a51c",
+    green: "#36c275",
+    greenDark: "#15834f",
+    red: "#ff5c70",
+    redDark: "#c52a3c",
+    pink: "#ff8ac7",
+    lavender: "#9a7cff",
+  },
+  radius: {
+    sm: 12,
+    md: 18,
+    lg: 26,
+    xl: 34,
+    pill: 999,
+  },
+  border: {
+    thin: 2,
+    thick: 4,
+  },
+  shadow: {
+    soft: {
+      shadowColor: "#1a3550",
+      shadowOffset: { width: 0, height: 8 },
+      shadowOpacity: 0.14,
+      shadowRadius: 14,
+      elevation: 5,
+    },
+    chunky: {
+      shadowColor: "#1a3550",
+      shadowOffset: { width: 0, height: 7 },
+      shadowOpacity: 0.28,
+      shadowRadius: 0,
+      elevation: 6,
+    },
+  },
+};

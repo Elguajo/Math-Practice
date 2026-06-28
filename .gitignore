@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+.serena/
+.DS_Store
+**/.DS_Store
+dist/
+web-build/
+coverage/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
